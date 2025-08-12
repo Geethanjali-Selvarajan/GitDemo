@@ -1,1 +1,3 @@
-<message> Hello from master branch</message>
+<<<<<<< HEAD
+<message>Hello from both branches</message>
+>>>>>>> GitWork
